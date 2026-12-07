@@ -28,4 +28,4 @@ If this policy ever changes, we'll update this page and the date above.
 
 ## Contact
 
-Open an issue at https://github.com/mikasacdalan/peekle-privacy/issues
+Email mikasacdalan@gmail.com, or open an issue at https://github.com/mikasacdalan/peekle-privacy/issues
